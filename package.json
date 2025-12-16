@@ -1,0 +1,23 @@
+{
+  "name": "demo-service-4",
+  "version": "1.0.0",
+  "description": "demo-service-4",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    
+    "pg": "^8.11.0",
+    
+    
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.6.1"
+  }
+}

@@ -1,0 +1,8 @@
+site_name: 'demo-service-4 Documentation'
+site_description: 'demo-service-4'
+
+nav:
+  - Home: index.md
+
+plugins:
+  - techdocs-core
